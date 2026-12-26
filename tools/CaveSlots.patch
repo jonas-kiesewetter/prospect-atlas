@@ -1,0 +1,55 @@
+--- a/IcarusDataMiner/Miners/CaveMiner.cs
++++ b/IcarusDataMiner/Miners/CaveMiner.cs
+@@ -1,4 +1,5 @@
+ // Copyright 2022 Crystal Ferrai
++// Modified for Prospect Atlas (2026) to report numeric cave slot locations.
+ //
+ // Licensed under the Apache License, Version 2.0 (the "License");
+ // you may not use this file except in compliance with the License.
+@@ -43,6 +44,7 @@
+ 
+ 		public bool Run(IProviderManager providerManager, Config config, Logger logger)
+ 		{
++			System.Diagnostics.Process.GetCurrentProcess().PriorityClass=System.Diagnostics.ProcessPriorityClass.BelowNormal;
+ 			logger.Log(LogLevel.Information, "Loading cave templates...");
+ 			Dictionary<string, CaveTemplate> templates = new();
+ 
+@@ -182,6 +184,16 @@
+ 										Count = instanceCount
+ 									};
+ 									template.OreData.Add(oreData);
++                                    foreach(var prop in instances.Properties){
++                                        var obj=(UScriptStruct)prop.GetValue(typeof(UScriptStruct))!;
++                                        FTransform transform;
++                                        if(obj.StructType is FTransform t) transform=t;
++                                        else if(obj.StructType is FStructFallback f){
++                                          if(f.Properties.Any(p=>p.Name.Text=="Translation")) transform=new(f);
++                                          else transform=new((FStructFallback)f.Properties[0].Tag!.GetValue(typeof(FStructFallback))!);
++                                        }else throw new Exception(obj.StructType.GetType().ToString());
++                                        template.Slots.Add(new Locator(transform.Translation,transform.Rotator()));
++                                    }
+ 								}
+ 								else if (foliageTypeName.StartsWith("FT_Mushroom"))
+ 								{
+@@ -298,6 +310,13 @@
+ 			}
+ 
+ 			templateCaves.Sort();
++            using(var ts=new StreamWriter(Path.Combine(config.OutputDirectory,"caveslots.tsv"))){
++             foreach(var cave in templateCaves)
++              foreach(var slot in cave.Template!.Slots){
++               var pt=cave.Location; pt.Transform(slot);
++               ts.WriteLine($"{cave.QuadName[0]}-{cave.ID}\t{pt.Position.X:F2}\t{pt.Position.Y:F2}\t{pt.Position.Z:F2}");
++              }
++            }
+ 			customCaves.Sort();
+ 
+ 			// Write template caves
+@@ -736,6 +755,7 @@
+ 
+ 			public IList<Locator> Entrances { get; } = new List<Locator>();
+ 
++			public List<Locator> Slots=new();
+ 			public IList<OreData> OreData { get; } = new List<OreData>();
+ 
+ 			public int TotalLakeCount { get; set; }

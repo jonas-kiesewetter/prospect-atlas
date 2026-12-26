@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.patch -text
+ProspectAtlas/Scripts/*.lua -text
+/LICENSE -text
+/NOTICE -text

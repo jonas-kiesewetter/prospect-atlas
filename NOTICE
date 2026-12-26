@@ -1,0 +1,43 @@
+Prospect Atlas 1.0.0, unofficial ICARUS overlay, 2026
+Licensed under the Apache License, Version 2.0. See LICENSE.
+Original work derived from the following projects by javidigani and contributors.
+
+https://github.com/javidigani/icarus-minimap
+982495a6079fc72ab60bdee4907555dde5ee5d68
+IcarusMinimapBridge/Scripts. Adapted main.lua, overlay.lua, settings.lua, infrastructure.lua and window.lua to disable the external browser feed, support native map actions, nearby points and navigation labels. Retained game asset references only.
+
+https://github.com/javidigani/icarus-cairn-atlas
+e76b62fea24323a5a0a1826db3225587bbb57e6b
+IcarusCairnAtlas/Scripts/ui.lua adapted as atlasui.lua with a rectangular panel. The tile orientation in atlas.lua follows atlas.lua from this project.
+
+https://github.com/javidigani/icarus-orbital-notepad
+d51a2cbe2353644c7df2100acfcfffa820d99cc1
+Editor and prospect lookup patterns from window.lua and ui.lua adapted into atlas.lua with local storage and search.
+
+External runtime UE4SS v4.0.0 has its own license. Local metadata can be generated with CrystalFerrai/IcarusDataMiner under Apache-2.0. No UE4SS binaries, game textures, Icarus Intel content, account data, personal saves or generated point databases are included in this source directory.
+This is an unofficial independent project. ICARUS belongs to its respective owners.
+
+0.4 alpha adds the local layer loader, original topographic renderer, symbol
+browser, journal integration, infrastructure and context actions. No network
+access from the Lua mod. Material Symbols Rounded by Google under Apache 2.0
+(10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7). Symbols converted to white 64px
+PNG masks with localized search aliases. See tools/symbols and symbols/NOTICE
+in an installation. The local relief renderer is separate from the UE4SS mod.
+
+
+tools/CaveSlots.patch is a modification for IcarusDataMiner, Copyright 2022
+Crystal Ferrai, Apache-2.0. It adds a numeric survey of template slot positions.
+https://github.com/CrystalFerrai/IcarusDataMiner
+Prospect Atlas additions include the read-only local voxel survey, the
+per-world stock journal, the inventory panel and double-click navigation.
+
+Prospect Atlas 0.4.1 adds directional navigation and 0.4.2 reads temporary mission markers. The release packaging adds a version string and an empty-state import hint. Game assets are resolved by path at runtime. mapdata.lua is from the upstream minimap and contains map bounds and tile paths. Optional data tools are available with the project source. No affiliation with RocketWerkz or Icarus Intel.
+
+Prospect Atlas 0.5 adds an English and German runtime UI, bilingual search,
+prospect detection and read-only local import, including a Lua zlib reader.
+The map, journal, minimap, route, compass, settings and startup scripts were
+modified to support these features. Windows setup and rollback are included.
+The installer can obtain a separate UE4SS distribution with user approval.
+The symbols in ProspectAtlas/symbols have their own NOTICE and LICENSE.
+
+Version 1.0.0 is the public release of the 0.5 runtime with updated version labels, documentation and distribution tooling.

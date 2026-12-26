@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prospect Atlas · Offline map for ICARUS</title>
+<meta name="description" content="In-game navigation for ICARUS. Plan a trip on Olympus with a zoomable map, a compact minimap and compass guidance.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}html{background:#071418;color:#e5efee;font:17px/1.58 system-ui,sans-serif;scroll-padding-top:20px}body{max-width:1160px;margin:auto;padding:0 40px}header,nav,.bar,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}header{justify-content:space-between;padding:18px 0}header a{display:flex;align-items:center;gap:10px;font-weight:650}nav{gap:16px}nav a{font-size:.92em}button,a{color:#8fdbcb;text-underline-offset:.22em}header a,nav a,.button{text-decoration:none}a:hover{color:#ffbf5b}button{font:inherit;font-size:.88em;background:#0e272c;border:1px solid #335459;border-radius:4px;padding:5px 12px;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ffbd52;outline-offset:4px}h1{margin:0}h1 img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #244548}h2{font-size:clamp(25px,3vw,37px);line-height:1.16;letter-spacing:-.03em;margin:10px 0 15px}p{margin:8px 0 14px}section{border-bottom:1px solid #294147;padding:38px 0}small,.kicker,dt{font:600 .8rem/1.4 Consolas,monospace;text-transform:uppercase;letter-spacing:.11em;color:#82d8c6}strong{color:#edf9f7}code,kbd{font: .91em Consolas,monospace;color:#fece80;overflow-wrap:anywhere}kbd{background:#172d32;border:1px solid #426267;border-radius:4px;padding:.2em .45em;color:#f1fffb;white-space:nowrap}section,footer{color:#b4c9c8}h2,h3{color:#f2fbf9}section:first-of-type{display:grid;grid-template-columns:1.55fr 1fr;gap:6%}.spec{align-self:center;border-left:2px solid #ffb448;padding-left:23px}dl,dd{margin:0}dd+dt{margin-top:16px}.button{display:inline-block;background:#ffb448;color:#071418;font-weight:700;padding:10px 18px;border-radius:4px}.button:hover{color:#06151a;background:#ffe0a2}.bar{margin-top:22px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:27px}article{border-top:1px solid #3c6063;padding-top:18px}article h3{margin:13px 0;font-size:1.23em}details{border-top:1px solid #294147}summary{cursor:pointer;color:#d9ece9;padding:16px 0}summary::marker{color:#ffb448}li+li{margin-top:9px}ol{padding-left:24px}li::marker{color:#87cdbc}footer{font-size:.86em;justify-content:space-between;padding:28px 0 40px}footer p{max-width:745px}footer div{display:flex;gap:14px;flex-wrap:wrap}html[lang=en] [lang=de],html[lang=de] [lang=en]{display:none}header strong{letter-spacing:-.02em}@media(max-width:770px){body{padding:0 17px;font-size:16px}section:first-of-type,.steps{grid-template-columns:1fr;gap:22px}header{gap:12px}nav{gap:13px}section{padding:28px 0}.spec{margin:8px 0}header img{width:29px}nav a{font-size:.88em}footer{gap:5px}}
+</style>
+</head>
+<body id="top">
+<header><a href="#top"><img src="mark.svg" alt="" width="40" height="36"><strong>Prospect Atlas</strong></a>
+<nav><a href="#guide"><span lang="en">Controls</span><span lang="de">Bedienung</span></a><a href="#install"><span lang="en">Setup</span><span lang="de">Installation</span></a><a href="#status">Status</a><button type="button" id="toggle" hidden>Deutsch</button></nav></header>
+<main>
+<h1><img src="cover.png" width="1280" height="640" alt="Prospect Atlas. Pick a point. Follow the compass. Offline ICARUS mod for Windows, version 1.0.0."></h1>
+<section>
+<div>
+<div class="kicker">Olympus &nbsp; / &nbsp; 1.0.0</div>
+<div lang="en"><h2>Find the entrance again.</h2><p>Mark the cave you walked past, give it a name and follow your compass back. The adjustable minimap keeps the next turn in view while you play.</p></div>
+<div lang="de"><h2>Finde den Eingang wieder.</h2><p>Markiere die Höhle am Wegesrand, gib ihr einen Namen und folge beim nächsten Ausflug dem Kompass zurück. Die kleine Karte zeigt die Richtung, während du spielst.</p></div>
+<div class="bar"><a class="button" href="https://github.com/jonas-kiesewetter/prospect-atlas/releases/download/v1.0.0/ProspectAtlas-1.0.0-Windows.zip"><span lang="en">Download for Windows ↓</span><span lang="de">Windows-ZIP laden ↓</span></a><a id="releases" hidden><span lang="en">Check releases ↗</span><span lang="de">Releases ansehen ↗</span></a></div>
+</div>
+<dl class="spec"><dt><span lang="en">Target setup</span><span lang="de">Zielsystem</span></dt><dd>Windows x64 · Steam · UE4SS 4.0.0</dd><dt><span lang="en">In-game interface</span><span lang="de">Spieloberfläche</span></dt><dd><span lang="en">English &amp; German · Local play on Olympus</span><span lang="de">Deutsch &amp; Englisch · Lokale Welt auf Olympus</span></dd><dt><span lang="en">Your data</span><span lang="de">Deine Daten</span></dt><dd><span lang="en">Local pins and notes. No account needed for Atlas.</span><span lang="de">Lokale Pins und Notizen. Kein Atlas-Konto nötig.</span></dd></dl>
+</section>
+<section id="guide"><div class="kicker">01 &nbsp; / &nbsp; <span lang="en">Field guide</span><span lang="de">Bedienung</span></div>
+<h2><span lang="en">From a pin to a destination</span><span lang="de">Vom Pin zum Ziel</span></h2>
+<div class="steps">
+<article><kbd>M</kbd> &nbsp; <kbd>F6</kbd><div lang="en"><h3>Choose a place</h3>Open the map and right-click to save a waypoint. Scroll to zoom in as far as 160×. F6 brings back the original map.</div><div lang="de"><h3>Ort auswählen</h3>Öffne die Karte und speichere per Rechtsklick einen Wegpunkt. Zoome mit dem Mausrad bis 160×. F6 zeigt wieder die Originalkarte.</div></article>
+<article><kbd>2×</kbd> &nbsp; <span lang="en">Left click</span><span lang="de">Linksklick</span><div lang="en"><h3>Start navigating</h3>Double-click a marker. A gold arrow points to an off-map target. The compass shows the distance. Mission markers are experimental.</div><div lang="de"><h3>Navigation starten</h3>Ein Doppelklick auf ein Symbol setzt das Ziel. Liegt es außerhalb der Minimap, zeigt ein goldener Pfeil die Richtung. Der Kompass zeigt die Distanz. Missionsmarker sind experimentell.</div></article>
+<article><kbd>F8</kbd> &nbsp; <kbd>F9</kbd><div lang="en"><h3>Make room</h3>Move or resize the minimap with F8, hide it with F9. Use F7 and F10 to change the area it covers.</div><div lang="de"><h3>Platz schaffen</h3>Verschiebe die Minimap mit F8 oder passe die Größe an. F9 blendet sie aus. F7 und F10 verändern den Ausschnitt.</div></article>
+</div></section>
+<section id="install"><div class="kicker">02 &nbsp; / &nbsp; Setup</div>
+<div lang="en"><h2>Open your local world</h2><ol><li>Exit ICARUS and wait for Steam to sync. Extract the Windows ZIP into its own folder.</li><li>Double-click <code>Install.cmd</code>. Confirm the detected folder and backup. Setup can download UE4SS 4.0.0 with your approval.</li><li>Host a local prospect and allow a few seconds for the initial import. Press <strong>M</strong> to open the map. Choose your language with <strong>F8</strong> during play.</li></ol></div>
+<div lang="de"><h2>Öffne deine lokale Welt</h2><ol><li>Beende ICARUS und warte auf die Steam-Synchronisierung. Entpacke das Windows-ZIP separat.</li><li>Starte <code>Install.cmd</code>. Bestätige den erkannten Spielordner und die Sicherung. Bei Bedarf lädt das Setup nach deiner Zustimmung UE4SS 4.0.0.</li><li>Lade deine eigene Welt und gib dem Auto-Import einige Sekunden Zeit. <strong>M</strong> öffnet die Karte. Mit <strong>F8</strong> wechselst du im Spiel die Sprache.</li></ol></div>
+<details><summary><span lang="en">Where is the copper?</span><span lang="de">Wo ist das Kupfer?</span></summary>
+<p lang="en">Choose <strong>Deep ore → Copper</strong> to see surface deposits from your local save. Detailed cave surveys and terrain relief require additional local tools.</p>
+<p lang="de">Unter <strong>Tiefenerz → Kupfer</strong> findest du die oberirdischen Vorkommen deines Spielstands. Für detaillierte Höhlendaten und Relief benötigst du weitere lokale Werkzeuge.</p></details>
+<details><summary><span lang="en">How do I undo setup?</span><span lang="de">Wie nehme ich die Installation zurück?</span></summary><p lang="en">Close ICARUS and run <code>Rollback.cmd</code> in the extracted folder. Your save progress stays intact.</p><p lang="de">Beende ICARUS und starte <code>Rollback.cmd</code> aus dem entpackten Ordner. Dein Spielfortschritt bleibt erhalten.</p></details></section>
+<section id="status"><div class="kicker">03 &nbsp; / &nbsp; Status</div>
+<div lang="en"><h2>Olympus · Build 161811</h2><p>We tested the upgrade, automatic import, language switch, zoom, ore filters and compass on a locally hosted world. Mission icons and mining updates are experimental. A joining client cannot import the host’s save. Press F6 on the map for the original view.</p></div>
+<div lang="de"><h2>Olympus · Build 161811</h2><p>In einer eigenen Welt haben wir Update, Auto-Import, Sprachwechsel, Zoom, Erzfilter und Kompass geprüft. Missionssymbole und Abbauerkennung sind experimentell. Gäste können den Spielstand des Hosts nicht importieren. F6 öffnet auf der Karte die Originalansicht.</p></div></section>
+</main>
+<footer><div><a href="https://github.com/javidigani/icarus-minimap">Icarus Minimap</a><a href="https://github.com/javidigani/icarus-cairn-atlas">Cairn Atlas</a><a href="https://github.com/javidigani/icarus-orbital-notepad">Orbital Notepad</a><a href="https://github.com/google/material-design-icons">Material Symbols</a></div>
+<p lang="en">Independent project based on work by javidigani and contributors. No affiliation with RocketWerkz or Icarus Intel. OpenAI Codex contributed code, artwork and text. Cover illustration uses invented terrain.</p>
+<p lang="de">Unabhängiges Projekt auf Basis der Arbeit von javidigani und weiteren Mitwirkenden. Keine Verbindung zu RocketWerkz oder Icarus Intel. OpenAI Codex hat Code, Grafik und Text mitgestaltet. Das Titelbild zeigt erfundenes Gelände.</p></footer>
+<script>
+const languageButton=document.getElementById('toggle');
+function changeLanguage(de){
+ document.documentElement.lang=de?'de':'en';
+ languageButton.textContent=de?'English':'Deutsch';
+ document.title=de?'Prospect Atlas · Offline-Karte für ICARUS':'Prospect Atlas · Offline map for ICARUS';
+}
+languageButton.hidden=false;
+changeLanguage(navigator.language.startsWith('de'));
+languageButton.onclick=()=>changeLanguage(document.documentElement.lang!=='de');
+const match=/^([a-z0-9-]+)\.github\.io$/i.exec(location.hostname);
+const slug=location.pathname.split('/')[1];
+if(match&&/^[a-z0-9_.-]+$/i.test(slug)&&!slug.endsWith('.html')){
+ const a=document.getElementById('releases');
+ a.href='https://github.com/'+match[1]+'/'+slug+'/releases';
+ a.hidden=false;
+}
+</script></body></html>

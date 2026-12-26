@@ -1,0 +1,154 @@
+# Google name followed by additional space-separated local search terms.
+home haus zuhause heim basis basislager hauptbasis base camp lager gebäude gebaeude stützpunkt stuetzpunkt
+house haus wohnhaus gebäude gebaeude basis bauwerk
+home_pin haus basis lager heimat zuhause heim wegpunkt spawn
+cottage hütte huette haus jagdhütte jagdhuette unterkunft basis lager
+bungalow hütte huette haus unterkunft
+camping zelt camp lager campingplatz rast basis schlafplatz biwak außenposten aussenposten
+warehouse lager lagerhaus depot kiste basis schuppen warenhaus
+shield_with_house unterschlupf schutz sicher haus basis lager
+fort festung burg schutz basis verteidigung
+castle burg festung turm basis
+bed bett schlafen schlafplatz schlafsack spawn wiederbelebung respawn
+sleep schlafplatz schlafen nacht
+hotel bett übernachten uebernachten schlafen
+garage garage schuppen lager werkstatt
+fence zaun mauer gehege gatter stall
+inventory_2 kiste lager inventar truhe depot beute loot vorräte vorrate vorraete
+box kiste lager box truhe beute loot vorräte vorrate vorraete
+package paket lieferung kiste fracht beute loot
+backpack rucksack inventar beute loot ausrüstung ausruestung verlorenes
+flag fahne flagge ziel marker markierung wegpunkt waypoint etappe
+flag_check ziel ende ankunft abgeschlossen fahne
+location_on position standort punkt wegpunkt waypoint pin ort markierung marker
+pin_drop pin position standort wegpunkt waypoint ort marker karte
+map_pin_heart pin favorit lieblingsort herz wegpunkt ort
+explore kompass navigation richtung erkunden erkundung
+map karte atlas landkarte gebiet region
+map_search karte suche erkunden sucheinsatz
+signpost richtung schild wegweiser kreuzung weg pfad
+route route weg pfad strecke reise wegpunkte linie
+hiking wandern wanderung laufweg pfad weg gebirge trekking
+directions_walk gehen laufen fußweg fussweg pfad
+directions_run laufen flucht rennen
+directions_boat boot schiff see wasser fluss
+kayaking kajak boot paddeln fluss wasser
+sailing segelboot segeln boot wasser
+anchor anker hafen ufer steg
+rocket rakete landung dropship landekapsel schiff raumschiff orbital
+rocket_launch rakete start landekapsel dropship orbit rückkehr rueckkehr
+satellite_alt satellit funk antenne relais sender radar
+radio funk radio sender antenne
+sensors radar signal leuchtfeuer sender scanner sensor beacon
+target ziel zielscheibe mission punkt markierung
+ads_click ziel zielscheibe fokus treffer
+crisis_alert alarm gefahr warnung ziel treffer
+star stern favorit wichtig
+question_mark frage fragezeichen unbekannt prüfen pruefen suchen
+check_circle erledigt fertig besucht abgeschlossen geprüft geprueft ausgebeutet
+check erledigt fertig offen besucht haken
+close kreuz schließen schliessen leer entfernt
+warning warnung gefahr vorsicht achtung alarm risiko
+dangerous gefahr achtung sperre bedrohung risiko gift
+skull schädel schaedel totenkopf tod gestorben leiche grab gefahr boss tödlich toedlich
+skull_list tod gegner totenkopf boss
+deceased grab friedhof gestorben tod leiche
+swords kampf schwert schwerter feind feinde gegner boss jagd waffe
+shield verteidigung schutz sicher schild rüstung ruestung
+lock schloss verschlossen gesperrt abgeschlossen
+lock_open offen geöffnet geoeffnet entsperrt zugang
+key schlüssel schluessel tür tuer zugang
+falling falle fallen fallgrube absturz schlucht gefahr
+pest_control schädlinge schaedlinge falle fallen ratten gift insekten
+pest_control_rodent nagetier ratte maus falle fallen schädlinge schaedlinge
+bomb bombe explosion sprengstoff falle fallen gefahr
+explosion explosion sprengstoff fallen gefahr
+pets tier tiere tierwelt tieren pfote haustier wild jagd tiergehege pferd wolf bär baer hund katze reittier mount
+cruelty_free tier tiere hase kaninchen jagd wild
+owl eule vogel vögel voegel tier tiere
+raven rabe vogel vögel voegel tier tiere
+bug_report käfer kaefer insekt insekten schädling schaedling wurm höhlenwurm hoehlenwurm
+emoji_nature biene bienen insekten blume tier tiere
+hive bienen honig bienenstock wabe waben
+phishing angel haken angeln fisch fische fischen see
+water wasser meer see fluss ufer brunnen quelle trinkwasser
+water_drop wasser tropfen trinken trinkwasser quelle brunnen flüssigkeit fluessigkeit
+water_drops wasser regen tropfen trinkwasser
+water_bottle flasche wasser trinken feldflasche
+water_pump wasser pumpe wasserpumpe brunnen
+waves wellen wasser see fluss meer ozean
+tsunami flut wasser welle meer
+flood überschwemmung ueberschwemmung hochwasser flut wasser
+opacity tropfen wasser öl oel oil
+mountain_steam geysir geysire geyser geysers vent vents dampf quelle thermalquelle enzym enzyme vulkan heiß heiss
+hot_tub geysir geysire geyser geysers vent vents quelle heiß heiss dampf
+volcano vulkan lava magma feuer geysir geysire geyser vent vents
+oil_barrel öl oel erdöl erdoel rohöl rohoel fass ölquelle oelquelle ölgeysir oelgeysir geysir geysire geyser vent vents
+local_gas_station treibstoff tankstelle tank benzin kraftstoff diesel öl oel
+propane_tank tank treibstoff gas brennstoff sauerstoff
+science wissenschaft forschung labor chemie enzym enzyme probe
+biotech biologie forschung wissenschaft labor enzym enzyme
+valve ventil leitung rohr pumpe
+plumbing rohr werkzeug pumpe leitung wasser
+terrain berg berge gebirge felsen höhle hoehle höhlen hoehlen höhleneingang hoehleneingang mine cave caves eingang pass gipfel fels bergbau erz
+landscape_2 berg berge höhle hoehle höhlen hoehlen mine cave caves höhleneingang hoehleneingang stollen tunnel eingang
+mountain_flag gipfel berg höhle hoehle höhleneingang hoehleneingang eingang mine bergbau erz
+landslide erdrutsch fels stein geröll geroell höhle hoehle verschüttet verschuettet blockade
+diamond diamant kristall edelstein rohstoff rohstoffe exotisch exoten exotics erz bergbau gold eisen kupfer platin titan silizium oxid oxit obsidian vorkommen mineral
+diamond_shine kristall exoten exotisch exotics wertvoll diamant erz mineral vorkommen
+factory fabrik industrie maschine bergbau mine bohrer erz verarbeitung schmelze
+engineering technik maschine werkzeug bergbau bohrer erz
+construction bau bauen baustelle hammer werkzeug werkzeuge bergbau mine spitzhacke hacke erz reparatur werkbank
+hardware hammer werkzeug bauen bergbau mine erz spitzhacke
+carpenter säge saege holz werkzeug werkbank zimmermann
+build werkzeug werkzeuge schraubenschlüssel schraubenschluessel werkstatt werkbank reparatur
+handyman werkzeug werkzeuge hammer schraubenschlüssel schraubenschluessel werkbank reparatur
+tools_power_drill bohrer bohrmaschine bohrung tiefenbohrer bergbau rohstoff erz erzader vorkommen bohrstelle
+tools_ladder leiter aufstieg klettern werkzeug
+stairs treppe stufen aufstieg
+bolt blitz energie strom elektrizität elektrizitaet generator akku
+electric_bolt blitz strom energie kabel
+power stecker strom energie versorgung generator anschluss
+solar_power solar sonne solarpanel energie strom
+wind_power windrad windkraft strom energie
+battery_full batterie akku strom energie
+light licht lampe beleuchtung
+flashlight_on licht lampe taschenlampe fackel
+forest wald bäume baeume baum holz forst
+park baum wald holz park
+nature baum pflanze natur
+grass gras pflanze pflanzen fasern weide
+eco blatt pflanzen pflanze kraut kräuter kraeuter natur
+potted_plant pflanze blume beet garten
+outdoor_garden garten beet pflanzen anbauen
+agriculture acker feld farm bauernhof landwirtschaft anbau ernte
+compost kompost dünger duenger pflanzen
+nutrition obst apfel essen nahrung lebensmittel ernte
+restaurant essen nahrung lebensmittel hunger besteck küche kueche kochen
+food_bank essen nahrung lebensmittel vorräte vorrate vorraete speisekammer küche kueche
+cooking kochen topf küche kueche essen nahrung herd
+outdoor_grill grill fleisch essen nahrung kochen feuer
+egg ei eier essen nest nahrung vogel
+lunch_dining mittagessen burger essen nahrung
+local_fire_department feuer lagerfeuer flamme brand brennstoff hitze
+fireplace kamin lagerfeuer feuer ofen kochen
+fire_extinguisher brand löschen loeschen feuerlöscher feuerloescher
+heat hitze heiß heiss wärme waerme
+emergency_heat feuer wärme waerme hitze gefahr
+sunny sonne wüste wueste heiß heiss trocken
+dark_mode mond nacht dunkel
+rainy regen wetter niederschlag
+air wind luft sauerstoff sturm
+storm sturm unwetter wetter
+cyclone wirbelsturm sturm wetter tornado
+umbrella regen schutz unterschlupf
+snowflake schnee eis kalt kälte kaelte arktis
+severe_cold frost schnee eis kälte kaelte gefahr
+snowing schnee eis kalt arktis
+medical_services medizin erste hilfe arzt heilung verbandskasten verband
+healing heilung pflaster verband medizin hilfe
+health_cross gesundheit heilung medizin kreuz hilfe
+pill medizin medikament pille
+vaccines impfung spritze gegengift medizin
+emergency notfall rettung hilfe
+trophy pokal trophäe trophaee belohnung erfolg sieg
